@@ -1,0 +1,20 @@
+{
+	"name": "bfl-cli",
+	"module": "index.ts",
+	"type": "module",
+	"private": true,
+	"bin": {
+		"bfl-cli": "./src/index.ts"
+	},
+	"devDependencies": {
+		"@types/bun": "latest"
+	},
+	"peerDependencies": {
+		"typescript": "^5"
+	},
+	"dependencies": {
+		"@clack/prompts": "^0.11.0",
+		"@types/figlet": "^1.7.0",
+		"figlet": "^1.9.4"
+	}
+}

@@ -1,0 +1,38 @@
+{
+  "version": "1.0.0",
+  "environment": {
+    "name": "skani-project",
+    "created": "2026-02-25T00:51:40.597Z",
+    "updated": "2026-02-25T00:52:02.885Z"
+  },
+  "skills": [
+    {
+      "id": "bfl-api",
+      "name": "skills",
+      "version": "master",
+      "source": {
+        "url": "https://github.com/black-forest-labs/skills/tree/master/skills/bfl-api",
+        "type": "github",
+        "owner": "black-forest-labs",
+        "repo": "skills",
+        "ref": "master",
+        "path": "skills/bfl-api"
+      },
+      "installedAt": "2026-02-25T00:51:40.599Z"
+    },
+    {
+      "id": "flux-best-practices",
+      "name": "skills",
+      "version": "master",
+      "source": {
+        "url": "https://github.com/black-forest-labs/skills/tree/master/skills/flux-best-practices",
+        "type": "github",
+        "owner": "black-forest-labs",
+        "repo": "skills",
+        "ref": "master",
+        "path": "skills/flux-best-practices"
+      },
+      "installedAt": "2026-02-25T00:52:00.563Z"
+    }
+  ]
+}
