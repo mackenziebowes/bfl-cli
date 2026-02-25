@@ -1,5 +1,10 @@
 # bfl-cli
 
+![hero](hero.png)
+```bash
+bfl-cli generate "A sleek dark terminal interface with glowing neon purple and cyan pixels coalescing into a beautiful photorealistic landscape image, digital art, cinematic lighting, futuristic CLI tool aesthetic, minimalist, high contrast" --model flux-2-pro --width 1920 --height 1080 --output hero.png
+```
+
 A CLI tool for generating images using Black Forest Labs FLUX models. Designed for agent use with args/flags.
 
 ## Installation
